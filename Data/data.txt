@@ -1,0 +1,123 @@
+Artificial Intelligence Overview
+
+Artificial Intelligence (AI) refers to systems that can perform tasks that typically require human intelligence, such as reasoning, learning, perception, and decision-making. Modern AI systems are largely powered by machine learning, especially deep learning models trained on large datasets.
+
+Machine Learning vs Deep Learning
+
+Machine Learning (ML) is a subset of AI where models learn patterns from data. Deep Learning (DL) is a subset of ML that uses neural networks with multiple layers (deep neural networks). Deep learning models are particularly effective for unstructured data such as text, images, audio, and video.
+
+Large Language Models (LLMs)
+
+Large Language Models are neural networks trained on massive text corpora to understand and generate human-like language. These models are typically based on the Transformer architecture and use self-attention mechanisms to capture contextual relationships between words.
+
+Examples of capabilities include:
+
+Question answering
+
+Text summarization
+
+Code generation
+
+Translation
+
+Conversational AI
+
+Popular AI Models
+
+GPT (Generative Pre-trained Transformer) models are decoder-only transformer models designed for text generation tasks.
+
+BERT (Bidirectional Encoder Representations from Transformers) is an encoder-only transformer optimized for understanding tasks like classification and named entity recognition.
+
+T5 (Text-to-Text Transfer Transformer) converts all NLP tasks into a text-to-text format and uses an encoder-decoder architecture.
+
+LLaMA (Large Language Model Meta AI) is a family of open-source foundation models optimized for efficiency and research use.
+
+Retrieval-Augmented Generation (RAG)
+
+RAG is an AI architecture that enhances language models by retrieving relevant information from an external knowledge base before generating responses. This approach reduces hallucinations and allows models to work with private or frequently updated data.
+
+Key components of RAG systems:
+
+Document loaders
+
+Text chunking
+
+Embedding generation
+
+Vector databases
+
+Similarity search
+
+Prompted generation
+
+Vector Databases
+
+Vector databases store high-dimensional embeddings and enable fast similarity search. They are essential for semantic retrieval in RAG systems.
+
+Common vector stores:
+
+FAISS: Lightweight, fast, in-memory vector search library.
+
+Pinecone: Managed vector database service.
+
+Weaviate: Open-source vector search engine with metadata filtering.
+
+Chroma: Simple local vector database optimized for prototyping.
+
+AI Frameworks and Tools
+
+LangChain is a framework for building LLM-powered applications with components such as chains, agents, tools, and memory.
+
+Hugging Face provides pre-trained models, datasets, and inference APIs for NLP, vision, and speech tasks.
+
+PyTorch and TensorFlow are the two most widely used deep learning frameworks for training and deploying AI models.
+
+Agentic AI Systems
+
+Agentic AI refers to systems where language models can autonomously plan, decide, and execute actions using tools. These systems typically use reasoning loops, tool calling, and memory to solve multi-step problems.
+
+Examples include:
+
+Autonomous research agents
+
+Code-writing agents
+
+AI copilots
+
+Workflow automation agents
+
+AI Deployment Considerations
+
+When deploying AI systems in production, engineers must consider:
+
+Latency
+
+Cost optimization
+
+Model versioning
+
+Monitoring and logging
+
+Data privacy and security
+
+Prompt version control
+
+Future Trends in AI
+
+Emerging trends in AI include:
+
+Multimodal models (text + image + audio)
+
+Smaller, more efficient foundation models
+
+On-device inference
+
+AI agents integrated into business workflows
+
+Regulation and responsible AI practices
+
+LangChain is a framework for developing applications powered by language models.
+It enables data-aware and agentic applications.
+RAG systems combine retrieval with generation to provide accurate answers.
+
+Siddharth is a good boy with knowledge of RAG and AI Intents
